@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Global Pick Hub Template Store — Cartoon, 3D & Shorts Templates for Creators</title>
-<meta name="description" content="See the preview, then buy: cartoon storyboard, 3D product video and Shorts posting template packs for creators. Download after payment, use in your own commercial videos.">
+<meta name="description" content="See the preview, then buy: cartoon storyboard, 3D product video and Shorts posting template packs for creators. Pay with Binance Pay or BEP20 USDT, ZIP delivered by email after payment confirmation, use in your own commercial videos.">
 <style>
 :root{--navy:#0b1f3a;--navy2:#173a6b;--gold:#d4af37;--gold2:#f2d67c;--bg:#f6f8fc;--card:#fff;--text:#16233a;--muted:#5b6b82;--line:#dbe4f2}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -101,7 +101,7 @@ h2{font-size:27px;margin:38px 0 6px}
 .actions{display:grid;grid-template-columns:1fr 1.25fr;gap:10px;margin-top:12px}
 .preview-btn{background:#fff;border:2px solid var(--navy);color:var(--navy);font-weight:800;border-radius:12px;padding:12px 8px}
 .preview-btn:hover{background:#eef3fb}
-.buy{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--navy);color:#fff;font-weight:800;border-radius:12px;padding:12px 8px;text-decoration:none}
+.buy{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--navy);color:#fff;font-weight:800;border-radius:12px;padding:12px 8px;text-decoration:none;border:0;width:100%}
 .buy.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1400}
 .note{font-size:13px;color:var(--muted);text-align:center;margin-top:9px}
 .free{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
@@ -129,6 +129,19 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
 .modal-foot .price{font-size:30px}
 .modal-foot .buy{flex:1;min-width:190px}
 .modal-foot .was{font-size:16px}
+
+.pay-amount{font-size:34px;font-weight:900;color:var(--navy);margin:6px 0 2px}
+.pay-amount small{font-size:15px;color:var(--muted);font-weight:700}
+.pay-option{border:1.5px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;background:#fbfcfe}
+.pay-option h4{margin:0 0 4px;color:var(--navy);font-size:16px}
+.pay-option p{margin:0 0 10px;color:var(--muted);font-size:14px}
+.pay-row{display:flex;gap:8px;align-items:stretch}
+.pay-value{flex:1;min-width:0;background:#0b1f3a;color:#f2d67c;border-radius:10px;padding:11px 12px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;word-break:break-all;display:flex;align-items:center}
+.copy-btn{flex:0 0 auto;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1400;border:0;font-weight:900;border-radius:10px;padding:0 18px}
+.pay-warn{background:#fff4e5;border:1px solid #f0c36d;color:#7a4d00;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:700;margin-top:10px}
+.steps{margin:14px 0 4px;padding-left:20px;font-size:15px}
+.steps li{margin:6px 0}
+.steps code{background:#eef3fb;border-radius:6px;padding:1px 6px;word-break:break-all}
 
 /* ---------- sticky mobile bar ---------- */
 .sticky-bar{display:none}
@@ -164,7 +177,8 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
 
 <div class="trust" aria-label="How buying works">
   <span><b>Preview first</b> — real sample in every pack</span>
-  <span><b>Instant download</b> — ZIP delivered right after payment</span>
+  <span><b>Binance Pay + BEP20 USDT</b> accepted</span>
+  <span><b>Manual delivery</b> — ZIP by email after payment confirmation</span>
   <span><b>Commercial use</b> — monetized &amp; client videos OK</span>
   <span><b>Free updates</b> — improved versions of your pack included</span>
 </div>
@@ -217,13 +231,12 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
           <li>Dialogue &amp; per-scene image/video prompt templates</li>
           <li>Voice direction + subtitle style guide</li>
         </ul>
-        <div class="price-row"><span class="price">$19</span></div>
+        <div class="price-row"><span class="price">19 USDT</span></div>
         <div class="actions">
           <button type="button" class="preview-btn" data-preview="cartoon-video-template-pack">Preview sample</button>
-          <!-- TODO: replace href with the real checkout link for this product -->
-          <a class="buy" href="#" data-checkout="cartoon-video-template-pack">Buy now</a>
+          <button type="button" class="buy" data-checkout="cartoon-video-template-pack">Buy now</button>
         </div>
-        <div class="note">ZIP download after payment · Commercial use included</div>
+        <div class="note">ZIP by email after payment confirmation · Commercial use included</div>
       </div>
     </article>
 
@@ -273,13 +286,12 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
           <li>Materials, background &amp; consistency notes</li>
           <li>Export checklist (9:16 and 16:9)</li>
         </ul>
-        <div class="price-row"><span class="price">$19</span></div>
+        <div class="price-row"><span class="price">19 USDT</span></div>
         <div class="actions">
           <button type="button" class="preview-btn" data-preview="3d-product-video-template-pack">Preview sample</button>
-          <!-- TODO: replace href with the real checkout link for this product -->
-          <a class="buy" href="#" data-checkout="3d-product-video-template-pack">Buy now</a>
+          <button type="button" class="buy" data-checkout="3d-product-video-template-pack">Buy now</button>
         </div>
-        <div class="note">ZIP download after payment · Commercial use included</div>
+        <div class="note">ZIP by email after payment confirmation · Commercial use included</div>
       </div>
     </article>
 
@@ -321,13 +333,12 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
           <li>Subtitle style guide (size, outline, highlight word)</li>
           <li>Posting checklist for Shorts &amp; Reels</li>
         </ul>
-        <div class="price-row"><span class="price">$9</span></div>
+        <div class="price-row"><span class="price">9 USDT</span></div>
         <div class="actions">
           <button type="button" class="preview-btn" data-preview="shorts-posting-subtitle-pack">Preview sample</button>
-          <!-- TODO: replace href with the real checkout link for this product -->
-          <a class="buy" href="#" data-checkout="shorts-posting-subtitle-pack">Buy now</a>
+          <button type="button" class="buy" data-checkout="shorts-posting-subtitle-pack">Buy now</button>
         </div>
-        <div class="note">ZIP download after payment · Commercial use included</div>
+        <div class="note">ZIP by email after payment confirmation · Commercial use included</div>
       </div>
     </article>
 
@@ -356,18 +367,17 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
         <h3>All-in-One Creator Bundle</h3>
         <p>All three packs together — everything you need to plan, shoot and post product and cartoon videos.</p>
         <ul>
-          <li>Cartoon Video Template Pack ($19)</li>
-          <li>3D Product Video Template Pack ($19)</li>
-          <li>Shorts Posting + Subtitle Pack ($9)</li>
+          <li>Cartoon Video Template Pack (19 USDT)</li>
+          <li>3D Product Video Template Pack (19 USDT)</li>
+          <li>Shorts Posting + Subtitle Pack (9 USDT)</li>
           <li>One download, every template in one place</li>
         </ul>
-        <div class="price-row"><span class="price">$29</span><span class="was">$47</span><span class="save">Save $18</span></div>
+        <div class="price-row"><span class="price">29 USDT</span><span class="was">47 USDT</span><span class="save">Save 18 USDT</span></div>
         <div class="actions">
           <button type="button" class="preview-btn" data-preview="all-in-one-creator-bundle">Preview sample</button>
-          <!-- TODO: replace href with the real checkout link for this product -->
-          <a class="buy gold" href="#" data-checkout="all-in-one-creator-bundle">Buy the bundle</a>
+          <button type="button" class="buy gold" data-checkout="all-in-one-creator-bundle">Buy the bundle</button>
         </div>
-        <div class="note">ZIP download after payment · Commercial use included</div>
+        <div class="note">ZIP by email after payment confirmation · Commercial use included</div>
       </div>
     </article>
   </div>
@@ -391,7 +401,7 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
   <h2>FAQ</h2>
   <div class="panel">
     <h3>How do I get my pack?</h3>
-    <p>After checkout you receive an instant ZIP download. Open the README inside first — it explains every file in order.</p>
+    <p>We accept <strong>Binance Pay</strong> and <strong>USDT on BEP20 (BNB Smart Chain)</strong> only. Tap Buy on a pack, pay the exact USDT amount, then send your transaction hash (or screenshot), the pack name and your email to <strong>CONTACT_TO_BE_ADDED</strong>. After we confirm your payment, we email you the ZIP manually — this is not an instant auto-download. Open the README inside first — it explains every file in order.</p>
     <h3>Do I need special software?</h3>
     <p>No. The packs are plain text/Markdown templates you can open anywhere and paste into your favorite AI video, image or editing tools.</p>
     <h3>Can I use these for client or monetized videos?</h3>
@@ -399,7 +409,7 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
     <h3>Are the characters and stories original?</h3>
     <p>Yes. All templates, characters and examples are original and generic — no copyrighted characters or copied content.</p>
     <h3>What if a pack is not for me?</h3>
-    <p>Preview a real sample above and try the free tools first to see the style. If something in your download is broken or missing, contact Global Pick Hub and we will fix or replace it.</p>
+    <p>Preview a real sample above and try the free tools first to see the style. If something in your download is broken or missing, contact us at CONTACT_TO_BE_ADDED and we will fix or replace it.</p>
   </div>
 </main>
 
@@ -409,7 +419,7 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
 </footer>
 
 <div class="sticky-bar">
-  <div class="txt">All-in-One Bundle<br><b>$29</b> <s>$47</s> · save $18</div>
+  <div class="txt">All-in-One Bundle<br><b>29 USDT</b> <s>47 USDT</s> · save 18 USDT</div>
   <a href="#packs">See packs</a>
 </div>
 
@@ -426,9 +436,49 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
     <div class="modal-foot">
       <span class="price" id="modalPrice"></span>
       <span class="was" id="modalWas"></span>
-      <!-- TODO: replace href with the real checkout link for this product -->
-      <a class="buy" id="modalBuy" href="#" data-checkout="">Buy now — download after payment</a>
+      <button type="button" class="buy" id="modalBuy" data-checkout="">Buy with Binance Pay / BEP20</button>
     </div>
+    <div class="note">Commercial use in your own videos included · No reselling the pack itself</div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="checkoutBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-head">
+      <div>
+        <div class="sample-tag">Checkout · Binance Pay / BEP20 USDT</div>
+        <h3 id="checkoutTitle">Buy</h3>
+      </div>
+      <button type="button" class="modal-close" id="checkoutClose" aria-label="Close checkout">&times;</button>
+    </div>
+    <div class="pay-amount"><span id="checkoutAmount">0</span> USDT <small>exact amount</small></div>
+    <p style="color:var(--muted);margin:0">Choose one payment option. We accept Binance Pay and BEP20 USDT only — no card payment.</p>
+
+    <div class="pay-option">
+      <h4>Option 1 · Binance Pay</h4>
+      <p>Open Binance Pay, send the exact amount above to this Pay ID:</p>
+      <div class="pay-row">
+        <div class="pay-value" id="binancePayId">BINANCE_PAY_ID_TO_BE_ADDED</div>
+        <button type="button" class="copy-btn" data-copy="binancePayId">Copy</button>
+      </div>
+    </div>
+
+    <div class="pay-option">
+      <h4>Option 2 · USDT on BEP20 (BNB Smart Chain)</h4>
+      <p>Send the exact amount above in USDT to this wallet address:</p>
+      <div class="pay-row">
+        <div class="pay-value" id="bep20Address">BEP20_USDT_ADDRESS_TO_BE_ADDED</div>
+        <button type="button" class="copy-btn" data-copy="bep20Address">Copy</button>
+      </div>
+      <div class="pay-warn">Send USDT on BEP20 network only. Other networks may be lost.</div>
+    </div>
+
+    <h4 style="color:var(--navy);margin:18px 0 2px">After you pay</h4>
+    <ol class="steps">
+      <li>Pay the <strong>exact amount</strong> shown above.</li>
+      <li>Send your <strong>transaction hash</strong> (or a screenshot), the <strong>pack name</strong> and <strong>your email</strong> to <code>CONTACT_TO_BE_ADDED</code>.</li>
+      <li>We confirm your payment and <strong>email you the ZIP manually</strong> — typically after the network confirms your transaction. This is not an instant auto-download.</li>
+    </ol>
     <div class="note">Commercial use in your own videos included · No reselling the pack itself</div>
   </div>
 </div>
@@ -437,23 +487,23 @@ footer strong{color:#fff}footer .gold{color:var(--gold)}
 var SAMPLES = {
   "cartoon-video-template-pack": {
     title: "Cartoon Video Template Pack",
-    price: "$19", was: "",
+    price: "19 USDT", was: "",
     sample: "<b>Template 04 — “The Little Bridge” (lesson: ask for help)</b>\n\n<b>Scene 3 of 7 · The wobbly bridge</b>\nVisual: Pip the fox cub (orange fur, cream belly, teal scarf — same in every scene) stops at a rope bridge over a stream. Blu the bird lands on the rail.\nDialogue — Blu: “One step at a time, Pip. I’ll count with you.”\nSubtitle: <b>One step</b> at a time\nCamera/sound: slow push-in, soft stream sounds, gentle music.\n\n<b>Copy-paste prompt:</b> “2D cartoon, vertical 9:16, Pip the fox cub (orange fur, cream belly, teal scarf) and Blu the small blue bird on a rope bridge over a stream, morning light, brave smile, consistent character design, no text”\n\n<i>…plus 9 more full storyboards, character sheet, dialogue and prompt templates.</i>"
   },
   "3d-product-video-template-pack": {
     title: "3D Product Video Template Pack",
-    price: "$19", was: "",
+    price: "19 USDT", was: "",
     sample: "<b>Template 02 — Small home gadget (6-shot list)</b>\n\n<b>Shot 1 · Hook (0–3s)</b> — Extreme close-up, product powers on. Camera: fast push-in. Subtitle: “Heats up in <b>seconds</b>”\n<b>Shot 2 · Reveal (3–7s)</b> — 360° orbit on a clean podium, soft studio light, gold rim light.\n<b>Shot 3 · Feature (7–12s)</b> — Macro detail of the main button/dial. Camera: slow slide left → right.\n\n<b>Copy-paste prompt:</b> “Glossy 3D product render, vertical 9:16, [your product] on a round podium, slow 360 orbit, soft studio lighting, navy background, gold rim light, ultra clean, no text, no logo”\n\n<i>…plus 9 more product shot lists, camera/lighting prompts and the export checklist.</i>"
   },
   "shorts-posting-subtitle-pack": {
     title: "Shorts Posting + Subtitle Pack",
-    price: "$9", was: "",
+    price: "9 USDT", was: "",
     sample: "<b>5 of the 30+ title hooks</b>\n1. Stop scrolling — this tiny [product] surprised me\n2. I wish I knew about this [product] sooner\n3. [Product] demo: is it actually worth it?\n4. 3 seconds in, you’ll see why everyone wants this\n5. Nobody talks about this [product] trick\n\n<b>Subtitle example (2–4 words, gold keyword):</b>\n“This tiny gadget” → “<b>surprised</b> me” → “watch till the <b>end</b>”\nStyle: bold rounded font, white with thick black outline, lower-middle, gentle pop-in.\n\n<i>…plus description, tags, Facebook caption, pinned-comment templates and the posting checklist.</i>"
   },
   "all-in-one-creator-bundle": {
     title: "All-in-One Creator Bundle",
-    price: "$29", was: "$47",
-    sample: "<b>Everything in the bundle</b>\n\n<b>1. Cartoon Video Template Pack ($19)</b> — 10 storyboards, character sheet, dialogue + prompt templates, voice/subtitle guide.\n<b>2. 3D Product Video Template Pack ($19)</b> — 10 shot lists, camera/lighting prompts, consistency notes, export checklist.\n<b>3. Shorts Posting + Subtitle Pack ($9)</b> — 30+ hooks, posting templates, subtitle style guide, checklist.\n\nBought separately: $47 · <b>Bundle: $29 — you save $18.</b>\nOne ZIP download after payment, commercial use in your own videos included."
+    price: "29 USDT", was: "47 USDT",
+    sample: "<b>Everything in the bundle</b>\n\n<b>1. Cartoon Video Template Pack (19 USDT)</b> — 10 storyboards, character sheet, dialogue + prompt templates, voice/subtitle guide.\n<b>2. 3D Product Video Template Pack (19 USDT)</b> — 10 shot lists, camera/lighting prompts, consistency notes, export checklist.\n<b>3. Shorts Posting + Subtitle Pack (9 USDT)</b> — 30+ hooks, posting templates, subtitle style guide, checklist.\n\nBought separately: 47 USDT · <b>Bundle: 29 USDT — you save 18 USDT.</b>\nPay with Binance Pay or BEP20 USDT; ZIP delivered by email after payment confirmation, commercial use in your own videos included."
   }
 };
 
@@ -492,8 +542,74 @@ document.querySelectorAll("[data-preview]").forEach(function (btn) {
 modalClose.addEventListener("click", closePreview);
 backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closePreview(); });
 document.addEventListener("keydown", function (e) {
-  if (e.key === "Escape" && backdrop.classList.contains("open")) closePreview();
+  if (e.key !== "Escape") return;
+  if (checkoutBackdrop.classList.contains("open")) closeCheckout();
+  else if (backdrop.classList.contains("open")) closePreview();
 });
+
+/* ---------- checkout (Binance Pay / BEP20 USDT) ---------- */
+var PRODUCTS = {
+  "cartoon-video-template-pack": { title: "Cartoon Video Template Pack", amount: "19" },
+  "3d-product-video-template-pack": { title: "3D Product Video Template Pack", amount: "19" },
+  "shorts-posting-subtitle-pack": { title: "Shorts Posting + Subtitle Pack", amount: "9" },
+  "all-in-one-creator-bundle": { title: "All-in-One Creator Bundle", amount: "29" }
+};
+var checkoutBackdrop = document.getElementById("checkoutBackdrop");
+var checkoutTitle = document.getElementById("checkoutTitle");
+var checkoutAmount = document.getElementById("checkoutAmount");
+var checkoutClose = document.getElementById("checkoutClose");
+var checkoutReturnFocus = null;
+
+function openCheckout(slug, trigger) {
+  var prod = PRODUCTS[slug];
+  if (!prod) return;
+  checkoutReturnFocus = trigger || document.activeElement;
+  checkoutTitle.textContent = prod.title;
+  checkoutAmount.textContent = prod.amount;
+  checkoutBackdrop.classList.add("open");
+  document.body.style.overflow = "hidden";
+  checkoutClose.focus();
+}
+function closeCheckout() {
+  checkoutBackdrop.classList.remove("open");
+  if (!backdrop.classList.contains("open")) document.body.style.overflow = "";
+  if (checkoutReturnFocus && checkoutReturnFocus.focus) checkoutReturnFocus.focus();
+}
+
+document.querySelectorAll("[data-checkout]").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var slug = btn.getAttribute("data-checkout");
+    if (btn.id === "modalBuy") closePreview();
+    openCheckout(slug, btn);
+  });
+});
+checkoutClose.addEventListener("click", closeCheckout);
+checkoutBackdrop.addEventListener("click", function (e) { if (e.target === checkoutBackdrop) closeCheckout(); });
+
+document.querySelectorAll("[data-copy]").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var el = document.getElementById(btn.getAttribute("data-copy"));
+    if (!el) return;
+    var text = el.textContent.trim();
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = "Copied";
+      setTimeout(function () { btn.textContent = old; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+});
+function fallbackCopy(text) {
+  var ta = document.createElement("textarea");
+  ta.value = text;
+  ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  document.body.removeChild(ta);
+}
 </script>
 </body>
 </html>
